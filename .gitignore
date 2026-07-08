@@ -69,3 +69,6 @@ coverage/
 .nyc_output/
 playwright-report/
 test-results/
+
+# Search-snapshot raw HTML (large, derivable; the .md snapshots are committed)
+.agents/search-snapshots/raw/

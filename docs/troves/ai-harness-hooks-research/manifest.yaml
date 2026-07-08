@@ -1,0 +1,40 @@
+id: ai-harness-hooks-research
+created: 2026-07-08
+tags:
+  - ai-harness-hooks
+  - claude-code
+  - opencode
+  - github-copilot
+  - openai-codex
+  - hooks
+  - lifecycle-events
+  - adapters
+sources:
+  - slug: claude-code-hooks
+    title: Hooks reference - Claude Code Docs
+    url: https://code.claude.com/docs/en/hooks
+    type: web
+    fetched: 2026-07-08T05:25:32Z
+    normalized: docs/troves/ai-harness-hooks-research/sources/claude-code-hooks/claude-code-hooks-snapshot.md
+    summary: docs/troves/ai-harness-hooks-research/sources/claude-code-hooks/claude-code-hooks-summary.md
+  - slug: opencode-plugins
+    title: Plugins | OpenCode
+    url: https://opencode.ai/docs/plugins/
+    type: web
+    fetched: 2026-07-08T05:25:38Z
+    normalized: docs/troves/ai-harness-hooks-research/sources/opencode-plugins/opencode-plugins-snapshot.md
+    summary: docs/troves/ai-harness-hooks-research/sources/opencode-plugins/opencode-plugins-summary.md
+  - slug: copilot-hooks-reference
+    title: GitHub Copilot hooks reference - GitHub Docs
+    url: https://docs.github.com/en/copilot/reference/hooks-configuration
+    type: web
+    fetched: 2026-07-08T05:25:38Z
+    normalized: docs/troves/ai-harness-hooks-research/sources/copilot-hooks-reference/copilot-hooks-reference-snapshot.md
+    summary: docs/troves/ai-harness-hooks-research/sources/copilot-hooks-reference/copilot-hooks-reference-summary.md
+  - slug: codex-hooks
+    title: Hooks – Codex | OpenAI Developers
+    url: https://developers.openai.com/codex/hooks
+    type: web
+    fetched: 2026-07-08T05:25:38Z
+    normalized: docs/troves/ai-harness-hooks-research/sources/codex-hooks/codex-hooks-snapshot.md
+    summary: docs/troves/ai-harness-hooks-research/sources/codex-hooks/codex-hooks-summary.md
