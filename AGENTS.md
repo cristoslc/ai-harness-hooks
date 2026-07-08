@@ -14,9 +14,17 @@ The root of this project MUST always be on `main`. All other branches live insid
 
 ## Test command
 
-Tests are not yet defined. Add `## Test command` here once a test runner is in place, or `## Test command exemption` if a test suite is intentionally absent during R&D.
+```sh
+npm test
+```
 
-Currently: **no automated tests**. All validation is manual + linting (`pre-commit run --all-files`).
+Runs vitest across all workspaces. The first workspace to land is `packages/schema`. Subpackages add tests as they appear; the root command runs them all.
+
+## Test coverage matrix
+
+The master coverage matrix lives at [`docs/spec/canonical-hook-schema-v0.1.md §9`](docs/spec/canonical-hook-schema-v0.1.md#9-coverage-matrix). It enumerates the test files in `packages/schema/src/__tests__/` and the schema types each file covers.
+
+**Pre-test inventory gate:** before running tests in a sashay, verify the coverage matrix in the spec still references paths that exist and covers the new paths from the sashay's diff. If a path is missing or stale, update the spec first.
 
 ## Domain vs. Technical Surfaces
 
