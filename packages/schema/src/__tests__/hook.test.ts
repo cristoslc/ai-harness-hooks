@@ -82,4 +82,9 @@ describe("validateHook", () => {
     }
     expect(() => validateHook(hook)).not.toThrow()
   })
+
+  it("rejects a hook without a handler", () => {
+    const hook = { id: "x", event: "PreToolUse" }
+    expect(() => validateHook(hook)).toThrow(ValidationError)
+  })
 })
