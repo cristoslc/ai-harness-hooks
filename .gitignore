@@ -26,6 +26,7 @@ node_modules/
 .svelte-kit/
 out/
 build/
+dist/
 *.tsbuildinfo
 .eslintcache
 
