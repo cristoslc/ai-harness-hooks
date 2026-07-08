@@ -1,0 +1,11 @@
+# Changelog
+
+All notable changes to this project are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [Unreleased]
+
+### Added
+- Initial repository scaffolding (AGENTS.md, docs/ tree, .gitignore, .gitattributes, pre-commit config)
+- Overnight research log: comparative hook docs for Claude Code, OpenCode, GitHub Copilot, OpenAI Codex
+  - `docs/musings/overnight-briefing-2026-07-08.md`
+  - `docs/troves/ai-harness-hooks-research/`
